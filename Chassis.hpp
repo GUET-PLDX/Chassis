@@ -8,7 +8,7 @@ depends:
 - id: GUET-PLDX/Motor
 - id: GUET-PLDX/RMMotor
 - id: GUET-PLDX/CMD
-  ref: 30b443bb9cc17a9060e7bbba33c5169cf6837b2e
+  ref: 4c4c66bf69a184242a6390036e59ac7515d42287
 - id: xrobot-org/MadgwickAHRS
 - id: GUET-PLDX/PowerControl
   ref: 5d06d27928970a736283d3f6273383534517c4f9
