@@ -8,12 +8,12 @@ depends:
 - id: GUET-PLDX/Motor
 - id: GUET-PLDX/RMMotor
 - id: GUET-PLDX/CMD
-  ref: 4c4c66bf69a184242a6390036e59ac7515d42287
+  ref: be4e1c5cd71a6e35addd92f0c21196bda49d89e8
 - id: xrobot-org/MadgwickAHRS
 - id: GUET-PLDX/PowerControl
   ref: 5d06d27928970a736283d3f6273383534517c4f9
 - id: GUET-PLDX/Referee
-  ref: 4eb967e28d76bfb3004ddb03a565b10741f1d888
+  ref: 48dc2a88b7ae7ce4ce34cc1b8b68fa1f3c3cfa2e
 - id: GUET-PLDX/SuperPower
   ref: 1876c9c8583b75aac027d37ade28ffedca96ffe9
 === END MANIFEST === */
