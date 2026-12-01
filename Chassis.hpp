@@ -15,7 +15,7 @@ depends:
 - id: GUET-PLDX/Referee
   ref: 48dc2a88b7ae7ce4ce34cc1b8b68fa1f3c3cfa2e
 - id: GUET-PLDX/SuperPower
-  ref: 1876c9c8583b75aac027d37ade28ffedca96ffe9
+  ref: 90d5ff60f293b7d9263700ef888294a9edfad61a
 === END MANIFEST === */
 // clang-format on
 
