@@ -261,8 +261,8 @@ class Omni {
 
       omni->timing_.cycle_time_us =
           (LibXR::Timebase::GetMicroseconds() - cycle_start).ToMicrosecond();
-      omni->timing_.max_cycle_time_us =
-          std::max(omni->timing_.max_cycle_time_us, omni->timing_.cycle_time_us);
+      omni->timing_.max_cycle_time_us = std::max(
+          omni->timing_.max_cycle_time_us, omni->timing_.cycle_time_us);
       const auto now = LibXR::Timebase::GetMilliseconds();
       const uint32_t elapsed_ms = (now - last_time).ToMillisecond();
       if (elapsed_ms >= CONTROL_PERIOD_MS &&
@@ -385,11 +385,10 @@ class Omni {
       case ChassisMode::FOLLOW:
       case ChassisMode::HOLE:
         motion_.setpoint.wz_rad_s =
-            -pid_follow_.Calculate(
-                chassis_event_ == ChassisMode::HOLE
-                    ? static_cast<float>(LibXR::PI) / 4.0f
-                    : 0.0f,
-                motion_.yawmotor_angle, dt_);
+            -pid_follow_.Calculate(chassis_event_ == ChassisMode::HOLE
+                                       ? static_cast<float>(LibXR::PI) / 4.0f
+                                       : 0.0f,
+                                   motion_.yawmotor_angle, dt_);
         break;
 
       case ChassisMode::NAVIGATION:
