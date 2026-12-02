@@ -11,11 +11,11 @@ depends:
   ref: f197ce0b06fdde7dec11a95a15be94633e2c6f47
 - id: xrobot-org/MadgwickAHRS
 - id: GUET-PLDX/PowerControl
-  ref: 13d15ed43857075bb4ad9da9ecf0fbd3e6c33cdd
+  ref: 09bbad16006ceccb0d457756cad76387010c5e4f
 - id: GUET-PLDX/Referee
   ref: 322382ff86aa1f62ced3f6ec84f529f523d2327d
 - id: GUET-PLDX/SuperPower
-  ref: f3348589f43b7a12eda34d1864566370a273262a
+  ref: a7d75702dab9384d57fdc4c36081e7a7caab32a9
 === END MANIFEST === */
 // clang-format on
 
